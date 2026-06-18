@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Belkalai Irina</title>
+    <style>
+        /* --- CSS : Design et Mise en page --- */
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #e74c3c;
+            --bg-color: #f9f9f9;
+            --text-color: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: var(--primary-color);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            padding: 15px 0;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: var(--secondary-color);
+        }
+
+        /* En-tête / Header */
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 100px 20px 50px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        header p {
+            font-size: 1.2em;
+            margin-top: 10px;
+        }
+
+        /* Sections */
+        section {
+            padding: 60px 20px;
+            max-width: 900px;
+            margin: auto;
+            border-bottom: 1px solid #ddd;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            border-left: 4px solid var(--secondary-color);
+            padding-left: 10px;
+            margin-bottom: 20px;
+        }
+
+        /* Grilles pour les compétences et infos */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .date-badge {
+            font-weight: bold;
+            color: var(--secondary-color);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+        /* Bouton de contact */
+        .contact-btn {
+            display: inline-block;
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="#profil">Profil</a></li>
+            <li><a href="#experiences">Expériences</a></li>
+            <li><a href="#formations">Formations</a></li>
+            <li><a href="#atouts">Atouts & Infos</a></li>
+        </ul>
+    </nav>
+
+    <header id="accueil">
+        <h1>Belkalai Irina [cite: 1]</h1>
+        <p>22 ANS [cite: 8] | Option Accueil & Vente [cite: 2, 7]</p>
+        <p>📍 Lieu-dit LEPINE, 23340 GENTIOUX [cite: 5, 6] | 📞 06 31 72 86 86 [cite: 12]</p>
+        <a href="mailto:belkalalirina@gmail.com" class="contact-btn">✉️ belkalalirina@gmail.com [cite: 11]</a>
+    </header>
+
+    <section id="profil">
+        <h2>Mon Profil [cite: 3]</h2>
+        <p>Je suis actuellement scolarisée en terminale professionnelle option accueil. Je souhaite poursuivre mes études en BTS Management Commercial Opérationnel. </p>
+    </section>
+
+    <section id="experiences">
+        <h2>Stages Professionnels [cite: 36]</h2>
+        <div class="grid-container">
+            <div class="card">
+                <p><span class="date-badge">Mars 2026</span> - IFSI Croix rouge Limoges [cite: 51]</p>
+                <p>Poste employé administratif et accueil [cite: 51]</p>
+            </div>
+            <div class="card">
+                <p><span class="date-badge">Juin 2025</span> - Novotel Limoges [cite: 49]</p>
+                <p>Poste hôtesse accueil sur 4 semaines [cite: 50]</p>
+            </div>
+            <div class="card">
+                <p><span class="date-badge">Janvier 2025</span> - Piscine municipale Aubusson [cite: 48]</p>
+                <p>Poste accueil du public sur 4 semaines [cite: 48]</p>
+            </div>
+            <div class="card">
+                <p><span class="date-badge">2024</span> - Mairie d'Aubusson [cite: 46]</p>
+                <p>Accueil du public et tâches administratives sur 5 semaines [cite: 47]</p>
+            </div>
+            <div class="card">
+                <p><span class="date-badge">2024</span> - Enseigne JARDILAND (Guéret) [cite: 45]</p>
+                <p>Relation client et aménagement des rayons sur 4 semaines [cite: 45]</p>
+            </div>
+            <div class="card">
+                <p><span class="date-badge">2023</span> - Enseigne CENTRAKOR (Limoges) [cite: 44]</p>
+                <p>Accueil, relation client et gestion rayons sur 4 semaines [cite: 44]</p>
+            </div>
+            <div class="card">
+                <p><span class="date-badge">2022</span> - PASSANT Yves SA (Aubusson) [cite: 42]</p>
+                <p>Accueil client et gestion des réserves sur 4 semaines [cite: 43]</p>
+            </div>
+            <div class="card">
+                <p><span class="date-badge">2022</span> - Enseigne CASA (Limoges) [cite: 41]</p>
+                <p>Stage de trois semaines en ameublement [cite: 41]</p>
+            </div>
+            <div class="card">
+                <p><span class="date-badge">2021</span> - LIBRAIRIE LA LICORNE (Aubusson) [cite: 39]</p>
+                <p>Stage de trois semaines (livres) [cite: 39, 40]</p>
+            </div>
+             <div class="card">
+                <p><span class="date-badge">2021</span> - Enseigne CULTURA (Limoges) [cite: 37]</p>
+                <p>Stage de deux semaines (biens et loisirs) [cite: 37, 38]</p>
+            </div>
+        </div>
+
+        <h2 style="margin-top: 40px;">Expériences Associatives [cite: 17]</h2>
+        <ul>
+            <li><strong>2024-2025 :</strong> Lycée Jean Jaurès - Suppléant CA administration du lycée [cite: 21, 31]</li>
+            <li><strong>2021-2023 :</strong> Lycée Jean Jaurès - Déléguée de classe [cite: 32]</li>
+            <li><strong>2021 :</strong> Secours catholique - Bénévolat banque alimentaire et tri linge de maison, vêtements [cite: 33, 34]</li>
+            <li><strong>2017-2021 :</strong> Collège Maurice Genevoix - Déléguée de classe [cite: 35]</li>
+        </ul>
+    </section>
+
+    <section id="formations">
+        <h2>Diplômes, Formations et Attestations [cite: 4]</h2>
+        <ul>
+            <li><strong>2023 (en cours) :</strong> Certificat d'aptitudes professionnelles (CAP VENTE) - Lycée professionnel Jean Jaurès (Aubusson) [cite: 7, 9]</li>
+            <li><strong>2021 :</strong> Certificat de formation générale (Brevet) - Collège Maurice Genevoix (Limoges) [cite: 10]</li>
+            <li><strong>2021 :</strong> Attestation scolaire de sécurité routière niveau 2 - Collège Maurice Genevoix [cite: 13]</li>
+            <li><strong>2021 :</strong> Journée citoyenneté - Gendarmerie de GUERET [cite: 14]</li>
+        </ul>
+    </section>
+
+    <section id="atouts">
+        <div class="grid-container">
+            <div class="card">
+                <h2>Mes Atouts [cite: 15]</h2>
+                <ul>
+                    <li>Rigoureuse [cite: 16]</li>
+                    <li>Polyvalente [cite: 18]</li>
+                    <li>Empathique [cite: 19]</li>
+                    <li>Sociable [cite: 20]</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h2>Informatique [cite: 22]</h2>
+                <ul>
+                    <li>Maîtrise de Word [cite: 23]</li>
+                    <li>Utilisation des Réseaux sociaux [cite: 24]</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h2>Centres d'intérêt [cite: 25]</h2>
+                <ul>
+                    <li>Mode et tendance [cite: 26]</li>
+                    <li>Shopping [cite: 27]</li>
+                    <li>Lecture [cite: 28]</li>
+                    <li>Vente [cite: 29]</li>
+                    <li>Sport [cite: 30]</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 - CV de Belkalai Irina. Créé pour la recherche de BTS MCO.</p>
+    </footer>
+
+    <script>
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href').substring(1);
+                const targetElement = document.getElementById(targetId);
+                
+                window.scrollTo({
+                    top: targetElement.offsetTop - 60, // Ajustement pour le menu fixe
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
